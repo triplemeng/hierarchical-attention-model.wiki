@@ -9,3 +9,4 @@ It mainly consists of 4 parts(from bottom to top): a word sequence layer, a word
 
 The whole idea is based on the following observation: each document(in our case, it's the IMDB review) is composed of several sentences. And each sentence plays a different role in determining the document's class(in our case, it's the sentiment). Some are more relevant than others. Similarly, each sentence is composed of a few words, and each word has a different weight in what the sentence means.
 
+
