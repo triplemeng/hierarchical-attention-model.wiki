@@ -7,4 +7,6 @@ The following image is taken from their paper, which reflects the hierarchical a
 
 It mainly consists of 4 parts(from bottom to top): a word sequence layer, a word-level attention layer, a sentence encoder, and a sentence-level attention layer. 
 
+Since the task(document classification) itself doesn't contain any sentence/document pairs like machine translation does, there's no natural way of forming any inter-attentions. Here an innovative way of forming intra-attention is proposed by the paper. As the figure shows, two context vectors $u_w$ and $u_s$ are used  
+
 
